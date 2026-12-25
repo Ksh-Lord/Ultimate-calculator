@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080d19;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 30px 12px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 650px;
+    background: #141e30;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px #0008;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 25px;
+}
+
+header p {
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    background: #263750;
+    color: white;
+    padding: 15px 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.toolbar button {
+    padding: 10px 15px;
+}
+
+.display {
+    background: #080d19;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+#expression {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #cbd5e1;
+    text-align: right;
+    font-size: 20px;
+}
+
+#result {
+    font-size: 35px;
+    color: #38bdf8;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+#calculate {
+    background: #2563eb;
+}
+
+#clear {
+    background: #dc2626;
+}
+
+.history {
+    margin-top: 25px;
+}
+
+.history h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+#historyList {
+    list-style: none;
+    color: #cbd5e1;
+}
+
+#historyList li {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width:450px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    .buttons {
+        gap: 6px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 13px 4px;
+    }
+}
